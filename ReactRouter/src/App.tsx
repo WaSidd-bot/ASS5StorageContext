@@ -1,6 +1,19 @@
 import { Route, Routes } from 'react-router'
 import { MainLayout } from '@/layouts';
-import { CreditsView, ErrorView, HomeView, MovieView, MoviesView, ReviewsView, SearchView, TrendingView, GenreView, TelevisionView, SeasonsView } from '@/views';
+import { CreditsView, 
+  ErrorView, 
+  HomeView, 
+  MovieView, 
+  MoviesView, 
+  ReviewsView, 
+  SearchView, 
+  TrendingView, 
+  GenreView, 
+  TelevisionView, 
+  SeasonsView,
+  CartView,
+  SettingsView,
+  FavoritesView } from '@/views';
 
 export const App = () => {
   return (
@@ -17,6 +30,9 @@ export const App = () => {
             <Route path="credits" element={<CreditsView />} />
             <Route path="reviews" element={<ReviewsView />} />
           </Route>
+          <Route path="/cart" element={<CartView />} />
+          <Route path="/favorites" element={<FavoritesView />} />
+          <Route path="/settings" element={<SettingsView />} />
         </Route>
       <Route path="*" element={<ErrorView />} />
     </Routes>

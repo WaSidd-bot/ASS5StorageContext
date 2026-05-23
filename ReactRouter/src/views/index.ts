@@ -11,3 +11,7 @@ export * from '@/views/GenreView';
 
 export * from '@/views/TelevisionView';
 export * from '@/views/SeasonsView';
+
+export * from '@/views/CartView';
+export * from '@/views/FavoritesView';
+export * from '@/views/SettingsView';
